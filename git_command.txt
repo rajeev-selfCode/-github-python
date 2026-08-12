@@ -1,0 +1,49 @@
+ Id CommandLine                                                                                                     
+  -- -----------                                                                                                     
+   1 try { . "c:\Users\rajiv\AppData\Local\Programs\Microsoft VS Code\c2d1b13fdc\resources\app\out\vs\workbench\co...
+   2 python .\testing.py                                                                                             
+   3 ls                                                                                                              
+   4 ls -l                                                                                                           
+   5 cls                                                                                                             
+   6 ls -l                                                                                                           
+   7 ls                                                                                                              
+   8 rm .\testing.py                                                                                                 
+   9 cls                                                                                                             
+  10 git init                                                                                                        
+  11 git init                                                                                                        
+  12 ls -Force                                                                                                       
+  13 Get-ChildItem -Force                                                                                            
+  14 cls                                                                                                             
+  15 dir                                                                                                             
+  16 dir -a                                                                                                          
+  17 dir                                                                                                             
+  18 cls                                                                                                             
+  19 dir -Forse                                                                                                      
+  20 dir -Force                                                                                                      
+  21 ls -Force                                                                                                       
+  22 clear                                                                                                           
+  23 cls                                                                                                             
+  24 git status                                                                                                      
+  25 ls                                                                                                              
+  26 dir                                                                                                             
+  27 git status                                                                                                      
+  28 rm .\testing.py                                                                                                 
+  29 cls                                                                                                             
+  30 git status                                                                                                      
+  31 git status                                                                                                      
+  32 git add .\testing.py                                                                                            
+  33 git add .\testing.py                                                                                            
+  34 git status                                                                                                      
+  35 git rm --cached .\testing.py                                                                                    
+  36 git status                                                                                                      
+  37 git add .\testing.py                                                                                            
+  38 git status                                                                                                      
+  39 git commit -m "added testing files"                                                                             
+  40 git config --global user.name "Rajeev"                                                                          
+  41 git config --global user.email "rajivraushan2@gmail.com"                                                        
+  42 git commit -m "added testing files"                                                                             
+  43 git status                                                                                                      
+  44 rm .\testing.py                                                                                                 
+  45 git status                                                                                                      
+  46 git restore testing.py                                                                                          
+  47 git status        
